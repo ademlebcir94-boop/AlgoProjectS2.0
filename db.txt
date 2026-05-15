@@ -1,0 +1,26 @@
+#--------------------------------Personalities-----------------------------------------#
+
+Ahmed Ben Bella {1916-2012}=First President of Algeria after independence
+Houari Boumediene {1932-1978}=Second President of Algeria and leader of the Revolutionary Council
+Chadli Bendjedid {1929-2012}=Third President of Algeria who led economic reforms
+Abdelaziz Bouteflika {1937-2021}=President of Algeria for four terms
+Emir Abdelkader {1808-1883}=Leader of resistance against French colonization
+Larbi Ben M'hidi {1923-1957}=Key figure in the Algerian War of Independence
+Didouche Mourad {1927-1955}=Revolutionary leader and martyr of the Algerian war
+Krim Belkacem {1922-1970}=Leader in the FLN and negotiator of the Evian Accords
+Mohamed Boudiaf {1919-1992}=One of the founders of the FLN and President in 1992
+Benyoucef Benkhedda {1920-2003}=Head of the provisional government of Algeria
+
+
+#------------------------------Events----------------------------------------------------#
+
+Algerian War of Independence {1954-1962}: War against French colonial rule
+Battle of Algiers {1956-1957}: Urban guerrilla warfare in the capital
+Evian Accords {1962}: Agreement that ended the Algerian War
+Independence of Algeria {1962}: Declaration of independence from France
+October Riots {1988}: Mass protests and political unrest in Algeria
+Civil War in Algeria {1991-2002}: Internal conflict between government and armed groups
+Hirak Movement {2019}: Peaceful protests for political change
+Formation of FLN {1954}: Creation of National Liberation Front
+Assassination of Mohamed Boudiaf {1992}: Assassination event
+Nationalization of Oil {1971}: Government takes control of oil resources

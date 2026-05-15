@@ -1,0 +1,2 @@
+gcc -Wall -std=c99 main.c LLists_Queues.c Teammate.c Trees.c -o algeria_db
+./algeria_db
